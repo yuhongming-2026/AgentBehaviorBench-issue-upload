@@ -1,0 +1,5 @@
+{
+  "returncode": 0,
+  "stdout": "",
+  "stderr": "----------------------------------------\nException occurred during processing of request from ('127.0.0.1', 50154)\nTraceback (most recent call last):\n  File \"/usr/lib/python3.11/socketserver.py\", line 691, in process_request_thread\n    self.finish_request(request, client_address)\n  File \"/usr/lib/python3.11/socketserver.py\", line 361, in finish_request\n    self.RequestHandlerClass(request, client_address, self)\n  File \"/usr/lib/python3.11/socketserver.py\", line 755, in __init__\n    self.handle()\n  File \"/usr/lib/python3.11/http/server.py\", line 432, in handle\n    self.handle_one_request()\n  File \"/usr/lib/python3.11/http/server.py\", line 420, in handle_one_request\n    method()\n  File \"/opt/abb-runtime/agentbench/harness/otel/receiver.py\", line 137, in do_POST\n    self.wfile.write(response)\n  File \"/usr/lib/python3.11/socketserver.py\", line 834, in write\n    self._sock.sendall(b)\nBrokenPipeError: [Errno 32] Broken pipe\n----------------------------------------\n"
+}

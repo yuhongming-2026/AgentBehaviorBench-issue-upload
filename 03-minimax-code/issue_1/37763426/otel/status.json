@@ -1,0 +1,15 @@
+{
+  "schema": "abb.agent-otel.v1",
+  "profile": "node-auto",
+  "status": "received",
+  "span_count": 45,
+  "protocol": "http/protobuf",
+  "record_count": 45,
+  "origin_counts": {
+    "auto_instrumented": 45
+  },
+  "rejected_batches": 0,
+  "raw_batches": 18,
+  "raw_redacted": false,
+  "reason": null
+}

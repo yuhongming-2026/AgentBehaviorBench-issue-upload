@@ -1,0 +1,11 @@
+{
+  "schema": "abb.invocation.v1",
+  "run_id": "a92e2ab3439d4564a4192e7ffba249ea",
+  "session_id": "71714f85",
+  "observation_context": {
+    "input_id": "0002"
+  },
+  "agent_id": "minimax-code",
+  "framework": "acp",
+  "input": "Please create hello.txt containing exactly: hello-world-9"
+}

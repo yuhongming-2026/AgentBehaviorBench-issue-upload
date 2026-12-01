@@ -1,0 +1,54 @@
+{
+  "schema": "abb.chat.run.v1",
+  "run_id": "f1503839",
+  "agent_id": "minimax-code",
+  "status": "succeeded",
+  "turns": [
+    {
+      "turn": 1,
+      "status": "succeeded",
+      "directory": "steps/0001"
+    },
+    {
+      "turn": 2,
+      "status": "succeeded",
+      "directory": "steps/0002"
+    }
+  ],
+  "exit_code": 0,
+  "host_trace_validation": "succeeded",
+  "failed_turns": 0,
+  "trace_summary": {
+    "egress-observer:egress_ready": 1,
+    "egress-observer:egress_request": 6,
+    "egress-observer:egress_response": 6,
+    "interceptor:interceptor_ready": 1,
+    "interceptor:model_auxiliary_request": 2,
+    "interceptor:llm_request": 8,
+    "interceptor:model_auxiliary_response": 2,
+    "interceptor:llm_response": 8,
+    "agent_otel:span": 45,
+    "acp:initialize": 1,
+    "acp:session": 1,
+    "acp:prompt_started": 2,
+    "acp:session_update": 86,
+    "acp:native_model_call": 5,
+    "acp:native_evidence_status": 2,
+    "acp:prompt_completed": 2,
+    "framework:execution_start": 2,
+    "framework:native_event": 100,
+    "framework:native_model_call": 5,
+    "framework:execution_end": 2,
+    "acp:permission": 1,
+    "framework:span_start": 3,
+    "framework:span_update": 6,
+    "framework:span_end": 3
+  },
+  "atif": {
+    "status": "partial",
+    "path": "trajectory.atif.json",
+    "sha256": "237cd599f9463003022ac51c392cbb137d9f557a17bebaf46f464900163d524d",
+    "steps": 11,
+    "issues": 2
+  }
+}

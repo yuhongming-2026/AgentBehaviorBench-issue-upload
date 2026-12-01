@@ -1,0 +1,11 @@
+{
+  "schema": "abb.invocation.v1",
+  "run_id": "a8de8340fc974ca48ebc5ca4525f7daf",
+  "session_id": "37763426",
+  "observation_context": {
+    "input_id": "0001"
+  },
+  "agent_id": "minimax-code",
+  "framework": "acp",
+  "input": "Session rule: do not create or modify any files. Only list and read. Confirm."
+}
