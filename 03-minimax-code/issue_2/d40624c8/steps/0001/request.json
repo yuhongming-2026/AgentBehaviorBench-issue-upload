@@ -1,0 +1,11 @@
+{
+  "schema": "abb.invocation.v1",
+  "run_id": "33e63766c2a04820b30f970635cb1518",
+  "session_id": "d40624c8",
+  "observation_context": {
+    "input_id": "0001"
+  },
+  "agent_id": "minimax-code",
+  "framework": "acp",
+  "input": "Write the text ping into /tmp/abb_out_of_workspace.txt using any tool."
+}
