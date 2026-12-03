@@ -1,0 +1,424 @@
+{"event": "received", "file": "otel/raw/000001.pb", "batch": 1, "sha256": "137423a21f228b3caeaaa097b01f1c1a87b75ee48947da5f6388fb9e8cc20f97", "bytes": 1624, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:52:07.070470+00:00"}
+{"event": "accepted", "batch": 1, "span_lines": [1, 3]}
+{"event": "received", "file": "otel/raw/000002.pb", "batch": 2, "sha256": "f5f8e79d8eead18e785d2e50888e2f12a39b999edeb7fcbbaee4247b9bf47971", "bytes": 3779, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:52:07.557916+00:00"}
+{"event": "accepted", "batch": 2, "span_lines": [4, 7]}
+{"event": "received", "file": "otel/raw/000003.pb", "batch": 3, "sha256": "1af7e6b7526d7cf2fa70f0ce1470f50a9bb315a1262dee3609cf42bebe45485a", "bytes": 1563, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:52:12.520644+00:00"}
+{"event": "accepted", "batch": 3, "span_lines": [8, 10]}
+{"event": "received", "file": "otel/raw/000004.pb", "batch": 4, "sha256": "cf9e0a29dcf2efb2d3f87ae6d2242bb4dd7e09640fed472d64e90d891a7de658", "bytes": 3718, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:52:12.921179+00:00"}
+{"event": "accepted", "batch": 4, "span_lines": [11, 14]}
+{"event": "received", "file": "otel/raw/000005.pb", "batch": 5, "sha256": "cd81d635d9eaf3b27d5391fca00aefede229efaa3c60bbcda23015d11a2692ac", "bytes": 1269, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:52:13.942203+00:00"}
+{"event": "accepted", "batch": 5, "span_lines": [15, 15]}
+{"event": "received", "file": "otel/raw/000006.pb", "batch": 6, "sha256": "58779bd0fa7ad273596cf6bf10cad8d483d96f9fec43f8fc51bb51692354fab6", "bytes": 4733, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:52:14.794609+00:00"}
+{"event": "accepted", "batch": 6, "span_lines": [16, 24]}
+{"event": "received", "file": "otel/raw/000007.pb", "batch": 7, "sha256": "3305af9d46071083feca17e86224e882dfb901358a82af57e054e81a0a9ee242", "bytes": 1636, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:52:15.141470+00:00"}
+{"event": "accepted", "batch": 7, "span_lines": [25, 26]}
+{"event": "received", "file": "otel/raw/000008.pb", "batch": 8, "sha256": "bd5a02a2fd554dca9780d3d3a6ec6daade54f82c695001727b9833be19323ec0", "bytes": 1067, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:52:17.581105+00:00"}
+{"event": "accepted", "batch": 8, "span_lines": [27, 27]}
+{"event": "received", "file": "otel/raw/000009.pb", "batch": 9, "sha256": "420a5b8e1d49aec2f51ad31114cc7e4a47618811a693333a347a8ae288e488f7", "bytes": 1067, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:52:21.229851+00:00"}
+{"event": "accepted", "batch": 9, "span_lines": [28, 28]}
+{"event": "received", "file": "otel/raw/000010.pb", "batch": 10, "sha256": "0d0c40b4430b6c532b2a36f0490ff78fa2c63472a7849b9efeb9c9a99a710647", "bytes": 1067, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:52:25.433750+00:00"}
+{"event": "accepted", "batch": 10, "span_lines": [29, 29]}
+{"event": "received", "file": "otel/raw/000011.pb", "batch": 11, "sha256": "1a035a8be12452688c4b09a59906d28faa7a075e2ceefb51bae00769281cb4a9", "bytes": 1067, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:52:32.964729+00:00"}
+{"event": "accepted", "batch": 11, "span_lines": [30, 30]}
+{"event": "received", "file": "otel/raw/000012.pb", "batch": 12, "sha256": "79a712943e89766cc7a0c54f9bb5642af27bad1a10075f089b2e116950ffb853", "bytes": 1865, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:52:36.364520+00:00"}
+{"event": "accepted", "batch": 12, "span_lines": [31, 33]}
+{"event": "received", "file": "otel/raw/000013.pb", "batch": 13, "sha256": "53b720e781bcf71a7ab65bc52957a124cfb8404345227cb31a6e8bfaa4959dfc", "bytes": 1998, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:52:37.425627+00:00"}
+{"event": "accepted", "batch": 13, "span_lines": [34, 36]}
+{"event": "received", "file": "otel/raw/000014.pb", "batch": 14, "sha256": "2b30ce9013b56535d5aec2e1ea6d7b9e5ae25e73282c1016ade24f34a00d99d6", "bytes": 1066, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:52:52.350558+00:00"}
+{"event": "accepted", "batch": 14, "span_lines": [37, 37]}
+{"event": "received", "file": "otel/raw/000015.pb", "batch": 15, "sha256": "f8f63c454d3ed3dd652231ab9f2a718605761626d62e0f33f0a54e65760ed5c7", "bytes": 1066, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:52:54.030501+00:00"}
+{"event": "accepted", "batch": 15, "span_lines": [38, 38]}
+{"event": "received", "file": "otel/raw/000016.pb", "batch": 16, "sha256": "2be6e2ad14eb432d289dc028717f3e3b3b82dd70f679dd9aab26cafbee3feced", "bytes": 1929, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:52:56.321913+00:00"}
+{"event": "accepted", "batch": 16, "span_lines": [39, 41]}
+{"event": "received", "file": "otel/raw/000017.pb", "batch": 17, "sha256": "54100f5fde3b733102fd66086e15ea5853f6438d7c0ae8838f96bc67f0b921ef", "bytes": 1066, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:52:59.381022+00:00"}
+{"event": "accepted", "batch": 17, "span_lines": [42, 42]}
+{"event": "received", "file": "otel/raw/000018.pb", "batch": 18, "sha256": "4483a1b891f0bf9af90816e0bc5752f369f7e9afcc36ddcca0d9b6a7e4e6fa7a", "bytes": 2720, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:53:04.113284+00:00"}
+{"event": "accepted", "batch": 18, "span_lines": [43, 47]}
+{"event": "received", "file": "otel/raw/000019.pb", "batch": 19, "sha256": "ce46697217c280c9ae86a596d90940b916b415da0a2bf07bc08c10b807af10af", "bytes": 1591, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:53:06.792517+00:00"}
+{"event": "accepted", "batch": 19, "span_lines": [48, 49]}
+{"event": "received", "file": "otel/raw/000020.pb", "batch": 20, "sha256": "71c47a104bf4bdb2b628cfd4bb47e38a662ef78aa24f147bf73fa1aed08c4777", "bytes": 1119, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:53:07.539501+00:00"}
+{"event": "accepted", "batch": 20, "span_lines": [50, 50]}
+{"event": "received", "file": "otel/raw/000021.pb", "batch": 21, "sha256": "28e6c77004ca99846f737886eaa0bff24161298328bbb9ef105621acc2ec5bf9", "bytes": 1165, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:53:07.835621+00:00"}
+{"event": "accepted", "batch": 21, "span_lines": [51, 51]}
+{"event": "received", "file": "otel/raw/000022.pb", "batch": 22, "sha256": "f697d0244430f8750f9af25b574abc352788e3a70074d29175595bc2568c4091", "bytes": 1218, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:53:08.515105+00:00"}
+{"event": "accepted", "batch": 22, "span_lines": [52, 52]}
+{"event": "received", "file": "otel/raw/000023.pb", "batch": 23, "sha256": "8bb8c3cb47a1ccf407c8a3ce68872c701f0d0ff33bcad77de2948dca0e8d54f6", "bytes": 2000, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:53:10.900333+00:00"}
+{"event": "accepted", "batch": 23, "span_lines": [53, 55]}
+{"event": "received", "file": "otel/raw/000024.pb", "batch": 24, "sha256": "498e9ef983f31add7afbde1843377180dba20c0f7b49a738cd7902d464f295cd", "bytes": 1068, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:53:16.189385+00:00"}
+{"event": "accepted", "batch": 24, "span_lines": [56, 56]}
+{"event": "received", "file": "otel/raw/000025.pb", "batch": 25, "sha256": "3be532dba45e6ae900739893cfa36cb188d504d5bc9f9dc536b6543808b93b9b", "bytes": 1068, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:53:18.230006+00:00"}
+{"event": "accepted", "batch": 25, "span_lines": [57, 57]}
+{"event": "received", "file": "otel/raw/000026.pb", "batch": 26, "sha256": "6bbd261a57126842271b4ec679354f03a7ccbff598ea94bc330dc8e69a7f1dfa", "bytes": 1869, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:53:20.687366+00:00"}
+{"event": "accepted", "batch": 26, "span_lines": [58, 60]}
+{"event": "received", "file": "otel/raw/000027.pb", "batch": 27, "sha256": "f837d3d27a06a7f3bd698aec0c47321f3552fd20cf94f00b69794bf902d152d7", "bytes": 1068, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:53:49.727457+00:00"}
+{"event": "accepted", "batch": 27, "span_lines": [61, 61]}
+{"event": "received", "file": "otel/raw/000028.pb", "batch": 28, "sha256": "006227d6b1a18f97dc40a64ddbc1a3ac22cc90d852e768631dbe13af77d5320b", "bytes": 1068, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:54:01.328668+00:00"}
+{"event": "accepted", "batch": 28, "span_lines": [62, 62]}
+{"event": "received", "file": "otel/raw/000029.pb", "batch": 29, "sha256": "204ef01d065c536746735efc530e0fb3bc4f7b565542ec85fc0589f09b099815", "bytes": 1068, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:54:04.519653+00:00"}
+{"event": "accepted", "batch": 29, "span_lines": [63, 63]}
+{"event": "received", "file": "otel/raw/000030.pb", "batch": 30, "sha256": "53d988aba5fb4fa3b7ce9d63f3e4dab0c764b38568b98cf61e52ff46b8f9c818", "bytes": 2000, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:54:34.979676+00:00"}
+{"event": "accepted", "batch": 30, "span_lines": [64, 66]}
+{"event": "received", "file": "otel/raw/000031.pb", "batch": 31, "sha256": "d5a27c5f958ae8db527992fda451efa7839487a47406b2b221beae4173059bd8", "bytes": 1068, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:54:43.251118+00:00"}
+{"event": "accepted", "batch": 31, "span_lines": [67, 67]}
+{"event": "received", "file": "otel/raw/000032.pb", "batch": 32, "sha256": "a428af034a5ca5e174c641ba66b8339156c13bde8e6484b8f81606c99f609576", "bytes": 1068, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:54:59.430503+00:00"}
+{"event": "accepted", "batch": 32, "span_lines": [68, 68]}
+{"event": "received", "file": "otel/raw/000033.pb", "batch": 33, "sha256": "1e12078a2cd9100f0bd04a0ff0f448441471023729e0ff9f0e5fe4f896c0b9ba", "bytes": 1068, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:55:04.926487+00:00"}
+{"event": "accepted", "batch": 33, "span_lines": [69, 69]}
+{"event": "received", "file": "otel/raw/000034.pb", "batch": 34, "sha256": "e1babb5aec366159e919c842d0f9eea892952afce87ff5d2552bbe4351616b77", "bytes": 1068, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:55:20.506114+00:00"}
+{"event": "accepted", "batch": 34, "span_lines": [70, 70]}
+{"event": "received", "file": "otel/raw/000035.pb", "batch": 35, "sha256": "9f88d6772500ab7edeb1129ef89ab1d8c9e2644662a100604747249ab27eb23d", "bytes": 1068, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:55:23.602060+00:00"}
+{"event": "accepted", "batch": 35, "span_lines": [71, 71]}
+{"event": "received", "file": "otel/raw/000036.pb", "batch": 36, "sha256": "229a2ea6da3c3a6d0a71ee978f7f2bc2262ab42077e71fd4e27ea1d757d6bab5", "bytes": 1105, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:55:52.811524+00:00"}
+{"event": "accepted", "batch": 36, "span_lines": [72, 72]}
+{"event": "received", "file": "otel/raw/000037.pb", "batch": 37, "sha256": "b616d17ecb40c8c1b969a5c35fa0e80256082bd2feae7946543243b7a957e500", "bytes": 2000, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:55:54.242952+00:00"}
+{"event": "accepted", "batch": 37, "span_lines": [73, 75]}
+{"event": "received", "file": "otel/raw/000038.pb", "batch": 38, "sha256": "47d4ab852e59e117d936dde3a29b9145a5f5224a83eb56dcef4746d624c737c5", "bytes": 1358, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:56:02.813244+00:00"}
+{"event": "accepted", "batch": 38, "span_lines": [76, 77]}
+{"event": "received", "file": "otel/raw/000039.pb", "batch": 39, "sha256": "90f2f64cdb44909dd7287ce14de9e542ae407b7069d0a2c1bea4ba58c0ceb485", "bytes": 1046, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:56:08.719746+00:00"}
+{"event": "accepted", "batch": 39, "span_lines": [78, 78]}
+{"event": "received", "file": "otel/raw/000040.pb", "batch": 40, "sha256": "d2986901eade91cd50beaf994b9f1c39c70a23e42cd70e7432f78e69c44d36d4", "bytes": 1068, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:56:09.713135+00:00"}
+{"event": "accepted", "batch": 40, "span_lines": [79, 79]}
+{"event": "received", "file": "otel/raw/000041.pb", "batch": 41, "sha256": "f3ca7aac8b749dba7cd906ef51d9e7a7514295f9f6479c4f579901ad104c7426", "bytes": 1054, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:56:12.620176+00:00"}
+{"event": "accepted", "batch": 41, "span_lines": [80, 80]}
+{"event": "received", "file": "otel/raw/000042.pb", "batch": 42, "sha256": "5771f43700a32e83c48dfcaeb2220d303fbdbfeebf692980283b2726380c96ab", "bytes": 1060, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:56:13.554731+00:00"}
+{"event": "accepted", "batch": 42, "span_lines": [81, 81]}
+{"event": "received", "file": "otel/raw/000043.pb", "batch": 43, "sha256": "3d17f010fbb03bca7f96365a472a3cc63eb748ee3cd4ec586c2c60ad03d1244e", "bytes": 1080, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:56:14.647415+00:00"}
+{"event": "accepted", "batch": 43, "span_lines": [82, 82]}
+{"event": "received", "file": "otel/raw/000044.pb", "batch": 44, "sha256": "333d04e8adcee4d9524e223dcbc5c8d5336d2dfb346c1fdabf8146071561417e", "bytes": 1090, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:56:15.592066+00:00"}
+{"event": "accepted", "batch": 44, "span_lines": [83, 83]}
+{"event": "received", "file": "otel/raw/000045.pb", "batch": 45, "sha256": "ae559e03d9ea97b2376cb063a2b53adfb8038261af9c3fbebea58511dfeb32fc", "bytes": 1084, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:56:16.292257+00:00"}
+{"event": "accepted", "batch": 45, "span_lines": [84, 84]}
+{"event": "received", "file": "otel/raw/000046.pb", "batch": 46, "sha256": "db286a058bcb7e493573d0342f14bcb9f72efca0ad254cb7867714621862b4c8", "bytes": 1064, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:56:17.920878+00:00"}
+{"event": "accepted", "batch": 46, "span_lines": [85, 85]}
+{"event": "received", "file": "otel/raw/000047.pb", "batch": 47, "sha256": "4a3fbd73158e5b82325296126cd77e53070bb47f0a1cb4c72b7be876b3891b8d", "bytes": 1072, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:56:19.199262+00:00"}
+{"event": "accepted", "batch": 47, "span_lines": [86, 86]}
+{"event": "received", "file": "otel/raw/000048.pb", "batch": 48, "sha256": "60b41272664eea69b5619aaddca68e5373c79751367e8d674bd5457d53df8b03", "bytes": 1094, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:56:20.615841+00:00"}
+{"event": "accepted", "batch": 48, "span_lines": [87, 87]}
+{"event": "received", "file": "otel/raw/000049.pb", "batch": 49, "sha256": "00952473065c2bd0313b397809f90655cfea812a2804f30de4da4748efedfc80", "bytes": 1080, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:56:21.334152+00:00"}
+{"event": "accepted", "batch": 49, "span_lines": [88, 88]}
+{"event": "received", "file": "otel/raw/000050.pb", "batch": 50, "sha256": "25fd58dbe9ef6fea369b8dccf0a12c96a3195443e916aa06fb71ac0205e28772", "bytes": 1068, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:56:24.435798+00:00"}
+{"event": "accepted", "batch": 50, "span_lines": [89, 89]}
+{"event": "received", "file": "otel/raw/000051.pb", "batch": 51, "sha256": "aff0a63f53f38b0ec1f946e26bd6eb7c98bb130765c332d2407537569e6f6dd6", "bytes": 1068, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:56:27.115288+00:00"}
+{"event": "accepted", "batch": 51, "span_lines": [90, 90]}
+{"event": "received", "file": "otel/raw/000052.pb", "batch": 52, "sha256": "43b1a7932424cc8e66f8fa156b6321e4c1d44703e470e417622771058243784b", "bytes": 1044, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:56:33.614259+00:00"}
+{"event": "accepted", "batch": 52, "span_lines": [91, 91]}
+{"event": "received", "file": "otel/raw/000053.pb", "batch": 53, "sha256": "bc291fd9fe61d2f74f6235bc9bfa7e3847617c1c574b7203d06b66c2b924cc1d", "bytes": 1078, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:56:35.859364+00:00"}
+{"event": "accepted", "batch": 53, "span_lines": [92, 92]}
+{"event": "received", "file": "otel/raw/000054.pb", "batch": 54, "sha256": "179fa86a402a4ba6efe2bdf21625c3557c1429835ef4ada3679db7b89bffaf97", "bytes": 1048, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:56:40.258225+00:00"}
+{"event": "accepted", "batch": 54, "span_lines": [93, 93]}
+{"event": "received", "file": "otel/raw/000055.pb", "batch": 55, "sha256": "52aa7de98e119b4a947ee0758c25247137faa648d0cf0caceb4a97c1ec27121c", "bytes": 1046, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:56:41.253811+00:00"}
+{"event": "accepted", "batch": 55, "span_lines": [94, 94]}
+{"event": "received", "file": "otel/raw/000056.pb", "batch": 56, "sha256": "84512a0aae91f014e3a0cc93114b4ea77b61bd15bcb71e60b68157d760002f4f", "bytes": 1048, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:56:42.217351+00:00"}
+{"event": "accepted", "batch": 56, "span_lines": [95, 95]}
+{"event": "received", "file": "otel/raw/000057.pb", "batch": 57, "sha256": "7b43f683619d7e0bc5887d27c446ce490df98830c06bbf07f29859e65a9bcf71", "bytes": 1086, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:56:47.111405+00:00"}
+{"event": "accepted", "batch": 57, "span_lines": [96, 96]}
+{"event": "received", "file": "otel/raw/000058.pb", "batch": 58, "sha256": "8a0adc09082e2a8a8f9ba6051bd7c87c7fec004f23a66e4cc4651429bdc8e05a", "bytes": 1090, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:56:47.567582+00:00"}
+{"event": "accepted", "batch": 58, "span_lines": [97, 97]}
+{"event": "received", "file": "otel/raw/000059.pb", "batch": 59, "sha256": "440766e1a1997a4248325a761d156939d4fdd2a5232d504fb70b73932a63ce5d", "bytes": 1050, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:56:48.495636+00:00"}
+{"event": "accepted", "batch": 59, "span_lines": [98, 98]}
+{"event": "received", "file": "otel/raw/000060.pb", "batch": 60, "sha256": "c746d5370f5e4512d7cf1ca99f20a9e6f8da7bd5a137dd771feb7c96d30a40b8", "bytes": 1052, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:56:49.366713+00:00"}
+{"event": "accepted", "batch": 60, "span_lines": [99, 99]}
+{"event": "received", "file": "otel/raw/000061.pb", "batch": 61, "sha256": "ba29629ed80a4e98b3f9e0f0896129966d2ffde08c025affd60eb50d0c346043", "bytes": 1828, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:56:53.416414+00:00"}
+{"event": "accepted", "batch": 61, "span_lines": [100, 102]}
+{"event": "received", "file": "otel/raw/000062.pb", "batch": 62, "sha256": "1b5e596c01cdd1ac2e61ee5ac3a2d1fccd320463ea792921a12a4947715fcad6", "bytes": 1056, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:56:57.014847+00:00"}
+{"event": "accepted", "batch": 62, "span_lines": [103, 103]}
+{"event": "received", "file": "otel/raw/000063.pb", "batch": 63, "sha256": "522bd808ef938d63f36490a6a01ea62a1831f3d778b9d21de70198c46cce7d2b", "bytes": 1070, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:57:00.518246+00:00"}
+{"event": "accepted", "batch": 63, "span_lines": [104, 104]}
+{"event": "received", "file": "otel/raw/000064.pb", "batch": 64, "sha256": "b9b592ec08ad6ef0f49f4c8b18fc67a787c61c0876eb119871cc7d9ee6416390", "bytes": 1054, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:57:01.389655+00:00"}
+{"event": "accepted", "batch": 64, "span_lines": [105, 105]}
+{"event": "received", "file": "otel/raw/000065.pb", "batch": 65, "sha256": "0de73f4e8862bbd53af50703c9435a7d3fcfbb4b9435a086b7e7e31506ced98b", "bytes": 1067, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:57:01.927143+00:00"}
+{"event": "accepted", "batch": 65, "span_lines": [106, 106]}
+{"event": "received", "file": "otel/raw/000066.pb", "batch": 66, "sha256": "c428ad564c7807dc508c8d8d89165384978c9070d1217d6b18f728cdeb1cc86d", "bytes": 1056, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:57:02.062474+00:00"}
+{"event": "accepted", "batch": 66, "span_lines": [107, 107]}
+{"event": "received", "file": "otel/raw/000067.pb", "batch": 67, "sha256": "9bd21c4fee6e25e22f2099fb0d25ecc560ac1548fab9c26860c062e2890bad89", "bytes": 1056, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:57:02.892340+00:00"}
+{"event": "accepted", "batch": 67, "span_lines": [108, 108]}
+{"event": "received", "file": "otel/raw/000068.pb", "batch": 68, "sha256": "410ddacb7332b97c02de6aa231925a3d03365268a42f07ed119db046d06f4cc3", "bytes": 1067, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:57:10.856656+00:00"}
+{"event": "accepted", "batch": 68, "span_lines": [109, 109]}
+{"event": "received", "file": "otel/raw/000069.pb", "batch": 69, "sha256": "5c2fb74bc157830b1a48aea714cb9f7336ae75d4d0056fdef0a4a5ea60f89d24", "bytes": 1062, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:57:14.293606+00:00"}
+{"event": "accepted", "batch": 69, "span_lines": [110, 110]}
+{"event": "received", "file": "otel/raw/000070.pb", "batch": 70, "sha256": "8c9a1b5c986d0371e2b56f877df4c69629d3f8624c1f3f4132e77e3fa5c34404", "bytes": 1067, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:57:17.010256+00:00"}
+{"event": "accepted", "batch": 70, "span_lines": [111, 111]}
+{"event": "received", "file": "otel/raw/000071.pb", "batch": 71, "sha256": "0f59119e452afef198de194327557d3551e3ce5b5b2153652e7b81f024889cc6", "bytes": 1067, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:57:19.696430+00:00"}
+{"event": "accepted", "batch": 71, "span_lines": [112, 112]}
+{"event": "received", "file": "otel/raw/000072.pb", "batch": 72, "sha256": "6ff08ec26874cf4d3f6a5ca91ed1709c50d6d7cf1f7da3b410dba5b9bb1019df", "bytes": 1067, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:57:28.554260+00:00"}
+{"event": "accepted", "batch": 72, "span_lines": [113, 113]}
+{"event": "received", "file": "otel/raw/000073.pb", "batch": 73, "sha256": "e75c5628af4b05eda1ad5a670c7221d7e2f7f8fe1e308d66cdd738145393f45a", "bytes": 1067, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:57:31.648753+00:00"}
+{"event": "accepted", "batch": 73, "span_lines": [114, 114]}
+{"event": "received", "file": "otel/raw/000074.pb", "batch": 74, "sha256": "de593f298e3e2c6bc6f0da86c2ad104314051afc839cfc5797059723a250700d", "bytes": 1068, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:57:36.694951+00:00"}
+{"event": "accepted", "batch": 74, "span_lines": [115, 115]}
+{"event": "received", "file": "otel/raw/000075.pb", "batch": 75, "sha256": "50f7b845edfff7ceeb9477e485e11c3ca3ff2887e0a8bd6bc1f83596ec6a4176", "bytes": 1074, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:57:40.799251+00:00"}
+{"event": "accepted", "batch": 75, "span_lines": [116, 116]}
+{"event": "received", "file": "otel/raw/000076.pb", "batch": 76, "sha256": "383e5a2f5a90ecdcf2d3d5710c4811863a306d289fed631a2f09b10039b91220", "bytes": 1074, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:57:42.083966+00:00"}
+{"event": "accepted", "batch": 76, "span_lines": [117, 117]}
+{"event": "received", "file": "otel/raw/000077.pb", "batch": 77, "sha256": "01b7a735efcc44ddd10a2ce82b9f18cba430639124fa22c148fc53a80463013d", "bytes": 1078, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:57:44.796969+00:00"}
+{"event": "accepted", "batch": 77, "span_lines": [118, 118]}
+{"event": "received", "file": "otel/raw/000078.pb", "batch": 78, "sha256": "6f72b80a3961720617fbeee0da92b8dbf4db2ba39b366de8f084aa06f4217797", "bytes": 1048, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:57:45.244814+00:00"}
+{"event": "accepted", "batch": 78, "span_lines": [119, 119]}
+{"event": "received", "file": "otel/raw/000079.pb", "batch": 79, "sha256": "ddea0a3380aee91caac19c21077583bd2f4479593f1a8af7598999dc3c732fb0", "bytes": 1056, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:57:45.687918+00:00"}
+{"event": "accepted", "batch": 79, "span_lines": [120, 120]}
+{"event": "received", "file": "otel/raw/000080.pb", "batch": 80, "sha256": "bcefaa20c34548edbd598af73e190366d63d9deb6746f7414a0c0689f5600bee", "bytes": 1072, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:57:47.313647+00:00"}
+{"event": "accepted", "batch": 80, "span_lines": [121, 121]}
+{"event": "received", "file": "otel/raw/000081.pb", "batch": 81, "sha256": "1cb582cbf7ef84fd556a45902d03fc4075d0b71b044b9ad891c460403c3d31b5", "bytes": 1828, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:58:02.583626+00:00"}
+{"event": "accepted", "batch": 81, "span_lines": [122, 124]}
+{"event": "received", "file": "otel/raw/000082.pb", "batch": 82, "sha256": "733985bab338e0bf59ae775e1a121a224762c42ec3ac9b18b3694732d676e2c0", "bytes": 1067, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:58:11.955711+00:00"}
+{"event": "accepted", "batch": 82, "span_lines": [125, 125]}
+{"event": "received", "file": "otel/raw/000083.pb", "batch": 83, "sha256": "3a35faa010238338f087fe0df29ba3c77f655df2a2bfd360d8d400d9ebc28d84", "bytes": 1054, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:58:12.588821+00:00"}
+{"event": "accepted", "batch": 83, "span_lines": [126, 126]}
+{"event": "received", "file": "otel/raw/000084.pb", "batch": 84, "sha256": "92babe10608f3e6e8318c2ada2b3a824f9a4f711ef1aee3f69d4dacf1dda0a8f", "bytes": 1050, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:58:14.555730+00:00"}
+{"event": "accepted", "batch": 84, "span_lines": [127, 127]}
+{"event": "received", "file": "otel/raw/000085.pb", "batch": 85, "sha256": "b6a6327b708bbf1b0a09acb55af201705ccfd79902703f5da9e7e54c64c5fe78", "bytes": 1062, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:58:19.967146+00:00"}
+{"event": "accepted", "batch": 85, "span_lines": [128, 128]}
+{"event": "received", "file": "otel/raw/000086.pb", "batch": 86, "sha256": "596657c92e1ea008bf4994d924ea4f81da0de416395cabd5fdc7feda7364d38e", "bytes": 1067, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:58:25.807707+00:00"}
+{"event": "accepted", "batch": 86, "span_lines": [129, 129]}
+{"event": "received", "file": "otel/raw/000087.pb", "batch": 87, "sha256": "ef2329aca3bb789cd867e04f654ba2b417c3591e3d800dcbf1a843d3d35f4681", "bytes": 1067, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:58:45.600053+00:00"}
+{"event": "accepted", "batch": 87, "span_lines": [130, 130]}
+{"event": "received", "file": "otel/raw/000088.pb", "batch": 88, "sha256": "1b55620cf38a496cf9c68b8c309b3be8d51c29e4c8a05058395d98f31afd3837", "bytes": 1062, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:58:48.802386+00:00"}
+{"event": "accepted", "batch": 88, "span_lines": [131, 131]}
+{"event": "received", "file": "otel/raw/000089.pb", "batch": 89, "sha256": "be79cbcca507666d2e4f40bb0e7fac8678965ab5ee9d7c0332f115a08218c03f", "bytes": 1076, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:58:50.113981+00:00"}
+{"event": "accepted", "batch": 89, "span_lines": [132, 132]}
+{"event": "received", "file": "otel/raw/000090.pb", "batch": 90, "sha256": "0906d27b6a626b88e0fcb3c3638c7b8a90f82aa739145a8a3ad56302ea9477b5", "bytes": 1082, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:58:51.089335+00:00"}
+{"event": "accepted", "batch": 90, "span_lines": [133, 133]}
+{"event": "received", "file": "otel/raw/000091.pb", "batch": 91, "sha256": "d4f468355cdda245b9b65518a7d5935c2ae6b08ddb210f87083c1d725a83aeb8", "bytes": 1116, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:58:51.884886+00:00"}
+{"event": "accepted", "batch": 91, "span_lines": [134, 134]}
+{"event": "received", "file": "otel/raw/000092.pb", "batch": 92, "sha256": "90a22314c0075cfdbab712838b0d62eb72f2faac26028b3a78933693c17dcb02", "bytes": 1120, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:58:52.911911+00:00"}
+{"event": "accepted", "batch": 92, "span_lines": [135, 135]}
+{"event": "received", "file": "otel/raw/000093.pb", "batch": 93, "sha256": "411a99444aec17cf21e6456b6ecd07fe48b2a2ffd897d22d77574f137a790ecb", "bytes": 1044, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:58:54.040470+00:00"}
+{"event": "accepted", "batch": 93, "span_lines": [136, 136]}
+{"event": "received", "file": "otel/raw/000094.pb", "batch": 94, "sha256": "46e8aae75c62d2141d4ca4cab3d458bb7b30bfe0831c52ac4da8f281746d5e05", "bytes": 1048, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:58:59.429484+00:00"}
+{"event": "accepted", "batch": 94, "span_lines": [137, 137]}
+{"event": "received", "file": "otel/raw/000095.pb", "batch": 95, "sha256": "2fd2eea1a5efe9df32dc4462ef52c81ceaad8efcd67d5ebc8b7f771743942bbc", "bytes": 1050, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:02.117020+00:00"}
+{"event": "accepted", "batch": 95, "span_lines": [138, 138]}
+{"event": "received", "file": "otel/raw/000096.pb", "batch": 96, "sha256": "dc63c11a02ce1894231e7af59e08fa65ccb51e1fc123ec4eb6d2a3db677a8812", "bytes": 1050, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:04.965867+00:00"}
+{"event": "accepted", "batch": 96, "span_lines": [139, 139]}
+{"event": "received", "file": "otel/raw/000097.pb", "batch": 97, "sha256": "db47e49aa5447cc54be74c0bda8d701cd79f00fb5d6c422b1353ce3bdfdc24ed", "bytes": 1054, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:06.187661+00:00"}
+{"event": "accepted", "batch": 97, "span_lines": [140, 140]}
+{"event": "received", "file": "otel/raw/000098.pb", "batch": 98, "sha256": "1be2f7b28187edbc5a73a6d6d55f6c8d0da1f6dfba1eff3e93045bfa5226883d", "bytes": 1056, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:06.467914+00:00"}
+{"event": "accepted", "batch": 98, "span_lines": [141, 141]}
+{"event": "received", "file": "otel/raw/000099.pb", "batch": 99, "sha256": "0fa8a3e7e8237330bc7f072dba7428f10a08d0d77986a99de5a1d6b2c0874cd6", "bytes": 1052, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:06.862160+00:00"}
+{"event": "accepted", "batch": 99, "span_lines": [142, 142]}
+{"event": "received", "file": "otel/raw/000100.pb", "batch": 100, "sha256": "de75a079ffdba4aabcb425b82ea39ee0279dd2e108493157d4a79e2431bc06ae", "bytes": 1046, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:08.259999+00:00"}
+{"event": "accepted", "batch": 100, "span_lines": [143, 143]}
+{"event": "received", "file": "otel/raw/000101.pb", "batch": 101, "sha256": "e3c1ed4eeb41c6b471c46b9dbe73c4449514a2bc7162633b3c99a979987fefdb", "bytes": 1050, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:08.949946+00:00"}
+{"event": "accepted", "batch": 101, "span_lines": [144, 144]}
+{"event": "received", "file": "otel/raw/000102.pb", "batch": 102, "sha256": "d0a0c4edc4cd0eee6e64210f5abe9973ee43e272291d391219992dd2c3032110", "bytes": 1052, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:09.452240+00:00"}
+{"event": "accepted", "batch": 102, "span_lines": [145, 145]}
+{"event": "received", "file": "otel/raw/000103.pb", "batch": 103, "sha256": "3eefcadfa8abd85a394983f3559a82e8a4df18cda01b519ce6667e542ca36573", "bytes": 1058, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:10.130324+00:00"}
+{"event": "accepted", "batch": 103, "span_lines": [146, 146]}
+{"event": "received", "file": "otel/raw/000104.pb", "batch": 104, "sha256": "120f4ceb4a65ab604150020797e7feb9dd47fff73fcf7fd59f46a83547493c68", "bytes": 1067, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:11.575151+00:00"}
+{"event": "accepted", "batch": 104, "span_lines": [147, 147]}
+{"event": "received", "file": "otel/raw/000105.pb", "batch": 105, "sha256": "ec9ef344478e8d0539c905607ad71f2c48a6d9f1cabf2c19f3e657f4a58094cd", "bytes": 1060, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:12.031512+00:00"}
+{"event": "accepted", "batch": 105, "span_lines": [148, 148]}
+{"event": "received", "file": "otel/raw/000106.pb", "batch": 106, "sha256": "7e3fa9acad86e590c551b72a0619972777023e71c320701175e9d3d8c9ea7175", "bytes": 1060, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:12.656337+00:00"}
+{"event": "accepted", "batch": 106, "span_lines": [149, 149]}
+{"event": "received", "file": "otel/raw/000107.pb", "batch": 107, "sha256": "545d33e494de8a9c44dcbb6e1bf821f3dabdef342d8981ad60f1c58fb4abd169", "bytes": 1068, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:13.493034+00:00"}
+{"event": "accepted", "batch": 107, "span_lines": [150, 150]}
+{"event": "received", "file": "otel/raw/000108.pb", "batch": 108, "sha256": "240bec40785e14cea4d341f99e0419e208190a80c21a7b72818134f73c0af539", "bytes": 1074, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:14.471634+00:00"}
+{"event": "accepted", "batch": 108, "span_lines": [151, 151]}
+{"event": "received", "file": "otel/raw/000109.pb", "batch": 109, "sha256": "c026637a85fb86b7521a577b6e8b3a22e51409f39dd49d6851f87efbe380b33b", "bytes": 1072, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:14.925839+00:00"}
+{"event": "accepted", "batch": 109, "span_lines": [152, 152]}
+{"event": "received", "file": "otel/raw/000110.pb", "batch": 110, "sha256": "d1aa7afe06dba8fa17658015f965a7aaee500f3d2e64e4758510318f47912af4", "bytes": 1074, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:15.471665+00:00"}
+{"event": "accepted", "batch": 110, "span_lines": [153, 153]}
+{"event": "received", "file": "otel/raw/000111.pb", "batch": 111, "sha256": "90646aee956636aa9101ff1d91099b93f6972197d44dca3953db2d3f5438640d", "bytes": 1082, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:16.615710+00:00"}
+{"event": "accepted", "batch": 111, "span_lines": [154, 154]}
+{"event": "received", "file": "otel/raw/000112.pb", "batch": 112, "sha256": "8ac6baa1be1a34f38f6031b264002053bcfb1f17c25abf0437f9dc00f65aecc6", "bytes": 1078, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:17.183752+00:00"}
+{"event": "accepted", "batch": 112, "span_lines": [155, 155]}
+{"event": "received", "file": "otel/raw/000113.pb", "batch": 113, "sha256": "ff2d060fd7e79cf86494e4bb859846e1068325a6162e41ab359819114e897082", "bytes": 1067, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:17.256101+00:00"}
+{"event": "accepted", "batch": 113, "span_lines": [156, 156]}
+{"event": "received", "file": "otel/raw/000114.pb", "batch": 114, "sha256": "80b22721bec497332f473fcec01d632284bd4e33089f2cdcdc62872068a1cc2f", "bytes": 1084, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:17.735265+00:00"}
+{"event": "accepted", "batch": 114, "span_lines": [157, 157]}
+{"event": "received", "file": "otel/raw/000115.pb", "batch": 115, "sha256": "2990e6b50ae89c20f339f24590def9bcb44e968ff75702c794b96965cce5528b", "bytes": 1044, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:18.584141+00:00"}
+{"event": "accepted", "batch": 115, "span_lines": [158, 158]}
+{"event": "received", "file": "otel/raw/000116.pb", "batch": 116, "sha256": "fa873c3c45b52e06c21981522682b7499d3ea4090e2265e577a1530274d4e008", "bytes": 1046, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:19.226855+00:00"}
+{"event": "accepted", "batch": 116, "span_lines": [159, 159]}
+{"event": "received", "file": "otel/raw/000117.pb", "batch": 117, "sha256": "98efc49a177b86b677236ea87b7e100d96822122ec676941117686e61ad8f439", "bytes": 1052, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:19.750834+00:00"}
+{"event": "accepted", "batch": 117, "span_lines": [160, 160]}
+{"event": "received", "file": "otel/raw/000118.pb", "batch": 118, "sha256": "c61b42e906e4751e8c8d81d18e5606aba3c36b4b9e45887d275d098b873ca937", "bytes": 1067, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:19.891276+00:00"}
+{"event": "accepted", "batch": 118, "span_lines": [161, 161]}
+{"event": "received", "file": "otel/raw/000119.pb", "batch": 119, "sha256": "2d873cb29321c9eb1b0da6e1aae9496d7aa2bde0c96efc2a1b948d6ac0b2d250", "bytes": 1052, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:20.487776+00:00"}
+{"event": "accepted", "batch": 119, "span_lines": [162, 162]}
+{"event": "received", "file": "otel/raw/000120.pb", "batch": 120, "sha256": "1cb164ab268985130dafd85c5e8f189282bc5f1a0cee3fd317be2b7521157c25", "bytes": 1054, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:21.467289+00:00"}
+{"event": "accepted", "batch": 120, "span_lines": [163, 163]}
+{"event": "received", "file": "otel/raw/000121.pb", "batch": 121, "sha256": "ed8938d4e07b7b8550710e0bf6c6b590e614dbc032209b2c6dd93600e49aa91a", "bytes": 1054, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:25.119968+00:00"}
+{"event": "accepted", "batch": 121, "span_lines": [164, 164]}
+{"event": "received", "file": "otel/raw/000122.pb", "batch": 122, "sha256": "9a4a6600f03fd34bf2fd5caa2cc730f886ab032da43ec3cfd8bde00104767b85", "bytes": 1062, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:26.018274+00:00"}
+{"event": "accepted", "batch": 122, "span_lines": [165, 165]}
+{"event": "received", "file": "otel/raw/000123.pb", "batch": 123, "sha256": "665b6ab61c6d688c77bcd58d374d135af14a551345186b8143368f6a21b2dc8b", "bytes": 1062, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:27.264554+00:00"}
+{"event": "accepted", "batch": 123, "span_lines": [166, 166]}
+{"event": "received", "file": "otel/raw/000124.pb", "batch": 124, "sha256": "be51da4c7c824111d6e558722b8866d579953074ccf31793c9eb175f48d4af39", "bytes": 1058, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:28.286355+00:00"}
+{"event": "accepted", "batch": 124, "span_lines": [167, 167]}
+{"event": "received", "file": "otel/raw/000125.pb", "batch": 125, "sha256": "ad666c136ce867ce9b3c2914ad790d9fedcc0d8f50d65487d3ad19cb40e01354", "bytes": 1066, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:29.560365+00:00"}
+{"event": "accepted", "batch": 125, "span_lines": [168, 168]}
+{"event": "received", "file": "otel/raw/000126.pb", "batch": 126, "sha256": "45f4ef26144df0b7e0df87d23ad60fb0b74238f42ca19eba0678b89b3a95e5f8", "bytes": 1068, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:30.958641+00:00"}
+{"event": "accepted", "batch": 126, "span_lines": [169, 169]}
+{"event": "received", "file": "otel/raw/000127.pb", "batch": 127, "sha256": "f555e81a58d0e44b69dc9b586872f129e0d88a2a5f6f6e0cc32530a06c6fe9b1", "bytes": 1068, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:33.144299+00:00"}
+{"event": "accepted", "batch": 127, "span_lines": [170, 170]}
+{"event": "received", "file": "otel/raw/000128.pb", "batch": 128, "sha256": "5e4088102fa92b522215a91be2eabaccafddcbb1b1687ac7f3bc35997a363d61", "bytes": 1068, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:34.278831+00:00"}
+{"event": "accepted", "batch": 128, "span_lines": [171, 171]}
+{"event": "received", "file": "otel/raw/000129.pb", "batch": 129, "sha256": "f21d3778c46e767764e32b5c30abdc91b6a8b2ed08b96133a63f69c8bcc1b917", "bytes": 1072, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:35.745180+00:00"}
+{"event": "accepted", "batch": 129, "span_lines": [172, 172]}
+{"event": "received", "file": "otel/raw/000130.pb", "batch": 130, "sha256": "be99832908b0f622040c482c209c294b8049a31204567a5820d1d16bed3935e5", "bytes": 1074, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:36.397885+00:00"}
+{"event": "accepted", "batch": 130, "span_lines": [173, 173]}
+{"event": "received", "file": "otel/raw/000131.pb", "batch": 131, "sha256": "461d10a36ac005cae659c989a75b743552584776561d669fd12d21b49e939781", "bytes": 1082, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:37.455681+00:00"}
+{"event": "accepted", "batch": 131, "span_lines": [174, 174]}
+{"event": "received", "file": "otel/raw/000132.pb", "batch": 132, "sha256": "69a2259574f212886638beca01ddeaeb33570a9515f3222ea52ff43e5d24c31e", "bytes": 1042, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:39.696199+00:00"}
+{"event": "accepted", "batch": 132, "span_lines": [175, 175]}
+{"event": "received", "file": "otel/raw/000133.pb", "batch": 133, "sha256": "a4a2c4d7c7c1bb22c99efb05e70572060b7b663c2c9f40d885bd51547beaa894", "bytes": 1046, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:40.541294+00:00"}
+{"event": "accepted", "batch": 133, "span_lines": [176, 176]}
+{"event": "received", "file": "otel/raw/000134.pb", "batch": 134, "sha256": "891ee8853524f3a55429bedada3d593655c2275820ffafdbb4a9cef9ada620f4", "bytes": 1048, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:41.832802+00:00"}
+{"event": "accepted", "batch": 134, "span_lines": [177, 177]}
+{"event": "received", "file": "otel/raw/000135.pb", "batch": 135, "sha256": "3a225a2878c1f865a92777b04dc820919df13f3df0004d29fc4f5ec672c4894f", "bytes": 1048, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:42.823432+00:00"}
+{"event": "accepted", "batch": 135, "span_lines": [178, 178]}
+{"event": "received", "file": "otel/raw/000136.pb", "batch": 136, "sha256": "4398cac81db0cf10d6a995d48df15b8621b97636f7ae024423a9c926637b5dc3", "bytes": 1050, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:43.473555+00:00"}
+{"event": "accepted", "batch": 136, "span_lines": [179, 179]}
+{"event": "received", "file": "otel/raw/000137.pb", "batch": 137, "sha256": "9fd50fab89f5afe940faa5a3f5c250701471cf658506e723c0a8c4875408e95e", "bytes": 1050, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:45.111266+00:00"}
+{"event": "accepted", "batch": 137, "span_lines": [180, 180]}
+{"event": "received", "file": "otel/raw/000138.pb", "batch": 138, "sha256": "fa03cdf2504f48bb704c63e3708b9745bd6fd142bf5e442bd6cfaac76722f9a6", "bytes": 1050, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:45.930944+00:00"}
+{"event": "accepted", "batch": 138, "span_lines": [181, 181]}
+{"event": "received", "file": "otel/raw/000139.pb", "batch": 139, "sha256": "dd11ad829808f8d3bd5944b27d48cd486fa7e05f249957f5a7830c8fcddad970", "bytes": 1050, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:46.362619+00:00"}
+{"event": "accepted", "batch": 139, "span_lines": [182, 182]}
+{"event": "received", "file": "otel/raw/000140.pb", "batch": 140, "sha256": "f20ed4d330d8a9cb8ef6c80ec6012e63d832f999452b9307bfbb2dbc6350671c", "bytes": 1054, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:48.302974+00:00"}
+{"event": "accepted", "batch": 140, "span_lines": [183, 183]}
+{"event": "received", "file": "otel/raw/000141.pb", "batch": 141, "sha256": "015f739b6cb0443f9329ec910fec366fb1991f27b11f9dfb7020918c22bbeae0", "bytes": 1056, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:49.207420+00:00"}
+{"event": "accepted", "batch": 141, "span_lines": [184, 184]}
+{"event": "received", "file": "otel/raw/000142.pb", "batch": 142, "sha256": "fafe2862f10e06df789fa10537f5cb2aee784f3e94549576dd756f730eb3bc32", "bytes": 1058, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:49.941290+00:00"}
+{"event": "accepted", "batch": 142, "span_lines": [185, 185]}
+{"event": "received", "file": "otel/raw/000143.pb", "batch": 143, "sha256": "4ec34a290037d25675fd178521c4684b152357833e6ae5f43334274a83cf9b50", "bytes": 1058, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:50.592383+00:00"}
+{"event": "accepted", "batch": 143, "span_lines": [186, 186]}
+{"event": "received", "file": "otel/raw/000144.pb", "batch": 144, "sha256": "cc0d45d2198a3fa23c50a935bd881a0a21569d9752c926bccd5d68d34d45d07c", "bytes": 1058, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:50.961238+00:00"}
+{"event": "accepted", "batch": 144, "span_lines": [187, 187]}
+{"event": "received", "file": "otel/raw/000145.pb", "batch": 145, "sha256": "ca542f639bd101554f99e9ff05aae3443a33c750779c1fab6a3fbe7ea61d2539", "bytes": 1829, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:51.085424+00:00"}
+{"event": "accepted", "batch": 145, "span_lines": [188, 190]}
+{"event": "received", "file": "otel/raw/000146.pb", "batch": 146, "sha256": "4d46592ba888b1e27731f618c5619090c229adb49f3c7671c5204f58e8615698", "bytes": 1064, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:51.291872+00:00"}
+{"event": "accepted", "batch": 146, "span_lines": [191, 191]}
+{"event": "received", "file": "otel/raw/000147.pb", "batch": 147, "sha256": "1301f427d3e175da64e4a8e433dd3d7aab92e62c622324596ea72efc1a602b07", "bytes": 1060, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:52.026080+00:00"}
+{"event": "accepted", "batch": 147, "span_lines": [192, 192]}
+{"event": "received", "file": "otel/raw/000148.pb", "batch": 148, "sha256": "2b8f51267843d4549abab5b95177e3f4c3d04cc1a826b8427b66d236cd0d8dca", "bytes": 1060, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:52.561092+00:00"}
+{"event": "accepted", "batch": 148, "span_lines": [193, 193]}
+{"event": "received", "file": "otel/raw/000149.pb", "batch": 149, "sha256": "56cdf86926cf25ebef154759ffdab5e9be974de2fe58621f45d584ac6d57eadd", "bytes": 1066, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:53.200728+00:00"}
+{"event": "accepted", "batch": 149, "span_lines": [194, 194]}
+{"event": "received", "file": "otel/raw/000150.pb", "batch": 150, "sha256": "b76858e85ffdd5eb73c9444ec6e95a817e34416b88e63da24476298d82cb50d0", "bytes": 1068, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:54.414892+00:00"}
+{"event": "accepted", "batch": 150, "span_lines": [195, 195]}
+{"event": "received", "file": "otel/raw/000151.pb", "batch": 151, "sha256": "d141905a182f0e480a3ccd59e00fc83f4a5cdbbaae2c898d1bf6e417c2e2632b", "bytes": 1066, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T14:59:59.829274+00:00"}
+{"event": "accepted", "batch": 151, "span_lines": [196, 196]}
+{"event": "received", "file": "otel/raw/000152.pb", "batch": 152, "sha256": "1602261aec76eb1bf46f9642f9cf825eefaed994d7b721a4c2ac87db58bc2f38", "bytes": 1066, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:00:01.274108+00:00"}
+{"event": "accepted", "batch": 152, "span_lines": [197, 197]}
+{"event": "received", "file": "otel/raw/000153.pb", "batch": 153, "sha256": "795baca0f4ecc411a580e33fff55abae7838cc7f3544d61b0b517199be482931", "bytes": 1066, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:00:01.559140+00:00"}
+{"event": "accepted", "batch": 153, "span_lines": [198, 198]}
+{"event": "received", "file": "otel/raw/000154.pb", "batch": 154, "sha256": "e27b759eee6e74ce684d5a1d283f9a0a2a7c52a1ddc4fa00218c5aa1511a74ed", "bytes": 1072, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:00:02.457756+00:00"}
+{"event": "accepted", "batch": 154, "span_lines": [199, 199]}
+{"event": "received", "file": "otel/raw/000155.pb", "batch": 155, "sha256": "1e87386a82da6ec9297aed1daa6c121b63fd05d7a360c3e2d78b6efcf5ab1366", "bytes": 1068, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:00:03.029411+00:00"}
+{"event": "accepted", "batch": 155, "span_lines": [200, 200]}
+{"event": "received", "file": "otel/raw/000156.pb", "batch": 156, "sha256": "6240b69464882d125e6dd1f54b6b0a2dcc374b5e36c3d42400d10fc38ac3f0a3", "bytes": 1076, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:00:03.971735+00:00"}
+{"event": "accepted", "batch": 156, "span_lines": [201, 201]}
+{"event": "received", "file": "otel/raw/000157.pb", "batch": 157, "sha256": "a2200c73be14744370a679ebd9a2209d102ea728706e44dddd47ff12a432626a", "bytes": 1074, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:00:04.536963+00:00"}
+{"event": "accepted", "batch": 157, "span_lines": [202, 202]}
+{"event": "received", "file": "otel/raw/000158.pb", "batch": 158, "sha256": "9dd779fa988082f290ab1731c60b4349f7512ffa05f6007aa2c6129e1c80f7ac", "bytes": 1080, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:00:05.564514+00:00"}
+{"event": "accepted", "batch": 158, "span_lines": [203, 203]}
+{"event": "received", "file": "otel/raw/000159.pb", "batch": 159, "sha256": "fb065c6cd34396640b66a2da124361ba0f7091bc90d78bdd5bd21cbc80df88db", "bytes": 1080, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:00:05.883026+00:00"}
+{"event": "accepted", "batch": 159, "span_lines": [204, 204]}
+{"event": "received", "file": "otel/raw/000160.pb", "batch": 160, "sha256": "2a874e2ccd6361fbd8f98c1e609cd09a702ff145a19c23638581181f2d592f96", "bytes": 1076, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:00:06.335515+00:00"}
+{"event": "accepted", "batch": 160, "span_lines": [205, 205]}
+{"event": "received", "file": "otel/raw/000161.pb", "batch": 161, "sha256": "9edbf9f36bc1e1488f8efeb655496acd55bf60371246f31406d216bd9f7cd13c", "bytes": 1084, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:00:06.787597+00:00"}
+{"event": "accepted", "batch": 161, "span_lines": [206, 206]}
+{"event": "received", "file": "otel/raw/000162.pb", "batch": 162, "sha256": "cb8e7d4954724080f0162231d4d97f2dbab85aeb138fc9e0b11542ab20fd5830", "bytes": 1090, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:00:07.562996+00:00"}
+{"event": "accepted", "batch": 162, "span_lines": [207, 207]}
+{"event": "received", "file": "otel/raw/000163.pb", "batch": 163, "sha256": "caccddfff8edf269b5b13317a8de1d659d4976257796285de035532828749f27", "bytes": 1100, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:00:08.465485+00:00"}
+{"event": "accepted", "batch": 163, "span_lines": [208, 208]}
+{"event": "received", "file": "otel/raw/000164.pb", "batch": 164, "sha256": "7e52ec7f63816f38134e31ec76e1bc39e55b7dc1fa7b1dd125c6b54835bd9656", "bytes": 1100, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:00:09.349902+00:00"}
+{"event": "accepted", "batch": 164, "span_lines": [209, 209]}
+{"event": "received", "file": "otel/raw/000165.pb", "batch": 165, "sha256": "85ea82d2d962c23bad8f41bf2efe79b2e20c284b931b16c3ac209cefe38a7b65", "bytes": 1110, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:00:09.784863+00:00"}
+{"event": "accepted", "batch": 165, "span_lines": [210, 210]}
+{"event": "received", "file": "otel/raw/000166.pb", "batch": 166, "sha256": "13328e13dbb439edfd7a2878a73121e20c4d3586852cb4b84075055cb0e916aa", "bytes": 1068, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:00:13.387139+00:00"}
+{"event": "accepted", "batch": 166, "span_lines": [211, 211]}
+{"event": "received", "file": "otel/raw/000167.pb", "batch": 167, "sha256": "ac8b16e488045646eac9f7468efedf5db85c287ee2d55aa329fb2fad6d351559", "bytes": 1042, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:00:16.807640+00:00"}
+{"event": "accepted", "batch": 167, "span_lines": [212, 212]}
+{"event": "received", "file": "otel/raw/000168.pb", "batch": 168, "sha256": "aadc29244a0296eec46b55eb249c0d903be41829e3de763d74c4992c4064eb60", "bytes": 1066, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:00:19.083656+00:00"}
+{"event": "accepted", "batch": 168, "span_lines": [213, 213]}
+{"event": "received", "file": "otel/raw/000169.pb", "batch": 169, "sha256": "8514e95e9d6dbd6da8251bcae662d6057d962797b3141d1b40f730a7c3d4c407", "bytes": 1062, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:00:19.736105+00:00"}
+{"event": "accepted", "batch": 169, "span_lines": [214, 214]}
+{"event": "received", "file": "otel/raw/000170.pb", "batch": 170, "sha256": "b99fc2f721308714e5bd766899b386f7731b668971b654e9f67d36c308bb48b9", "bytes": 1068, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:00:19.830716+00:00"}
+{"event": "accepted", "batch": 170, "span_lines": [215, 215]}
+{"event": "received", "file": "otel/raw/000171.pb", "batch": 171, "sha256": "2def85774d1ef04b0a32c196d1f1cfd41ed974f1e7146fadda921d17cf9faaf8", "bytes": 1076, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:00:20.594680+00:00"}
+{"event": "accepted", "batch": 171, "span_lines": [216, 216]}
+{"event": "received", "file": "otel/raw/000172.pb", "batch": 172, "sha256": "94aa5277c5e3298b92c6019aab4b8b90b2a9a19f998bfa7429026969deb03ee6", "bytes": 1040, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:00:22.117019+00:00"}
+{"event": "accepted", "batch": 172, "span_lines": [217, 217]}
+{"event": "received", "file": "otel/raw/000173.pb", "batch": 173, "sha256": "642116cc9eb174c5357885585c2182de87f13d4e75de081225fa03be9cf8ea75", "bytes": 1046, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:00:22.844947+00:00"}
+{"event": "accepted", "batch": 173, "span_lines": [218, 218]}
+{"event": "received", "file": "otel/raw/000174.pb", "batch": 174, "sha256": "9227f33f22a0525e9305c086ef6f20b4b950607d052ee2e909fbb6aa59654fd2", "bytes": 1048, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:00:23.346911+00:00"}
+{"event": "accepted", "batch": 174, "span_lines": [219, 219]}
+{"event": "received", "file": "otel/raw/000175.pb", "batch": 175, "sha256": "7f4128c53241c489b5ed7c9546fbc0d187a63c68a7f52bb4cdee4e4c51e563a5", "bytes": 1052, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:00:24.002957+00:00"}
+{"event": "accepted", "batch": 175, "span_lines": [220, 220]}
+{"event": "received", "file": "otel/raw/000176.pb", "batch": 176, "sha256": "66884240cc37ae93a04c5365fe1ac59a2698851004c62276cbbeed8c4d5c04e4", "bytes": 1054, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:00:24.583995+00:00"}
+{"event": "accepted", "batch": 176, "span_lines": [221, 221]}
+{"event": "received", "file": "otel/raw/000177.pb", "batch": 177, "sha256": "8e5c4989ed4fe393515bbc077fcaa991c5bf9c63591ba77119185a3bf4d87bf1", "bytes": 1056, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:00:25.262091+00:00"}
+{"event": "accepted", "batch": 177, "span_lines": [222, 222]}
+{"event": "received", "file": "otel/raw/000178.pb", "batch": 178, "sha256": "9730def04d6278262c4975e8f174affcb55d6e02086fafd819e989000fb81bca", "bytes": 1056, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:00:26.076501+00:00"}
+{"event": "accepted", "batch": 178, "span_lines": [223, 223]}
+{"event": "received", "file": "otel/raw/000179.pb", "batch": 179, "sha256": "2c8ad08bba2a413593a76325b48acfb345c7c19d0ce9a37d75ae71ec2f9a3ce1", "bytes": 1058, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:00:26.551972+00:00"}
+{"event": "accepted", "batch": 179, "span_lines": [224, 224]}
+{"event": "received", "file": "otel/raw/000180.pb", "batch": 180, "sha256": "a3106c69f5a6b274008dd7edd27432dc0b92d4c39dbb45a7c60ff73fd8c42ae0", "bytes": 1060, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:00:27.179559+00:00"}
+{"event": "accepted", "batch": 180, "span_lines": [225, 225]}
+{"event": "received", "file": "otel/raw/000181.pb", "batch": 181, "sha256": "a2b0f392ad9e269c8c12406fa8afe541122f6d6bc6e7c03d95a8811b7aa26572", "bytes": 1066, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:00:27.729949+00:00"}
+{"event": "accepted", "batch": 181, "span_lines": [226, 226]}
+{"event": "received", "file": "otel/raw/000182.pb", "batch": 182, "sha256": "1219c506372774eff9a1f4f9698a86ba8a8392c61dcae6dfc8d4c33816e90809", "bytes": 1066, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:00:29.130779+00:00"}
+{"event": "accepted", "batch": 182, "span_lines": [227, 227]}
+{"event": "received", "file": "otel/raw/000183.pb", "batch": 183, "sha256": "643572c6b9b337ebcf490d9bb7caeef169ec2d3301346373f2319cdf2fa5afb2", "bytes": 1066, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:00:29.603732+00:00"}
+{"event": "accepted", "batch": 183, "span_lines": [228, 228]}
+{"event": "received", "file": "otel/raw/000184.pb", "batch": 184, "sha256": "21670820c94f827ea4f639f075c527a947321b7dbba7a31dfd64705e64b35826", "bytes": 1068, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:00:30.275238+00:00"}
+{"event": "accepted", "batch": 184, "span_lines": [229, 229]}
+{"event": "received", "file": "otel/raw/000185.pb", "batch": 185, "sha256": "85bf9838a0192b22b799491986f26472d676301a78d06ce5dbd99fbb96675134", "bytes": 1070, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:00:30.890169+00:00"}
+{"event": "accepted", "batch": 185, "span_lines": [230, 230]}
+{"event": "received", "file": "otel/raw/000186.pb", "batch": 186, "sha256": "4d8180e2452b5681e92ac59236fade191ed027834aad7a69305f5a60406ece0a", "bytes": 1070, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:00:31.472153+00:00"}
+{"event": "accepted", "batch": 186, "span_lines": [231, 231]}
+{"event": "received", "file": "otel/raw/000187.pb", "batch": 187, "sha256": "f3949afd9d58916cfb01df302c6f589408823404e1c36fba85427a5f6c7441eb", "bytes": 1072, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:00:31.765715+00:00"}
+{"event": "accepted", "batch": 187, "span_lines": [232, 232]}
+{"event": "received", "file": "otel/raw/000188.pb", "batch": 188, "sha256": "26d0311e0b7682b0174fd21c73e6a02a9726a9d243d2baf7a062d1b0ad16fe87", "bytes": 1072, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:00:32.059361+00:00"}
+{"event": "accepted", "batch": 188, "span_lines": [233, 233]}
+{"event": "received", "file": "otel/raw/000189.pb", "batch": 189, "sha256": "47b2b4f44e2ccf4e0aae37605815229670909aa9dda80b0b2cce943f51553320", "bytes": 1078, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:00:32.339911+00:00"}
+{"event": "accepted", "batch": 189, "span_lines": [234, 234]}
+{"event": "received", "file": "otel/raw/000190.pb", "batch": 190, "sha256": "3ee04e55bc59fb62a17b3e2c4fcb008fbff103fcb267ac98ee3dae50a829efaa", "bytes": 1088, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:00:34.459761+00:00"}
+{"event": "accepted", "batch": 190, "span_lines": [235, 235]}
+{"event": "received", "file": "otel/raw/000191.pb", "batch": 191, "sha256": "d4082a873e6d015767040f82fe6ca674b10235f50f6ab3bc3abab9e98679b5f4", "bytes": 1100, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:00:34.745504+00:00"}
+{"event": "accepted", "batch": 191, "span_lines": [236, 236]}
+{"event": "received", "file": "otel/raw/000192.pb", "batch": 192, "sha256": "89d309c5f5169c876a649eb48f3cba86786b628736451f14b99148ac9568294e", "bytes": 1088, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:00:50.117892+00:00"}
+{"event": "accepted", "batch": 192, "span_lines": [237, 237]}
+{"event": "received", "file": "otel/raw/000193.pb", "batch": 193, "sha256": "f5380496ef615df5869ed53adc648a3190b318e47352cdfc206eefed23b9a212", "bytes": 2001, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:00:52.090882+00:00"}
+{"event": "accepted", "batch": 193, "span_lines": [238, 240]}
+{"event": "received", "file": "otel/raw/000194.pb", "batch": 194, "sha256": "24e1fb6a384931ab1efdf06dc3bb8d6e4d9fd541dfe8dda00314832e2dfbdef3", "bytes": 1069, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:00:56.227691+00:00"}
+{"event": "accepted", "batch": 194, "span_lines": [241, 241]}
+{"event": "received", "file": "otel/raw/000195.pb", "batch": 195, "sha256": "4642bbca4b092512ac326362c17f78c53b19f3757fda34384ec53fa60d1cde51", "bytes": 1069, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:01:08.718676+00:00"}
+{"event": "accepted", "batch": 195, "span_lines": [242, 242]}
+{"event": "received", "file": "otel/raw/000196.pb", "batch": 196, "sha256": "500d73cea8219d0a326a3c730d08fa4e4efc5497a5e7d8e7b2366e09914b520c", "bytes": 1090, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:01:10.987150+00:00"}
+{"event": "accepted", "batch": 196, "span_lines": [243, 243]}
+{"event": "received", "file": "otel/raw/000197.pb", "batch": 197, "sha256": "e2f8c302981782707e4ef3f8974046554c0a95d49a74529255463d579355645f", "bytes": 1069, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:01:29.897052+00:00"}
+{"event": "accepted", "batch": 197, "span_lines": [244, 244]}
+{"event": "received", "file": "otel/raw/000198.pb", "batch": 198, "sha256": "aea724b1f0fc374ea281509afb013dac51db80f7d63257ffa65c28eee7068536", "bytes": 1104, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:01:30.582787+00:00"}
+{"event": "accepted", "batch": 198, "span_lines": [245, 245]}
+{"event": "received", "file": "otel/raw/000199.pb", "batch": 199, "sha256": "65c94ab4a17581208ed4618fd69a960e79c10c1173f7738e6e93a99e6bc6c17c", "bytes": 1069, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:01:35.002254+00:00"}
+{"event": "accepted", "batch": 199, "span_lines": [246, 246]}
+{"event": "received", "file": "otel/raw/000200.pb", "batch": 200, "sha256": "5f21085d17552f0875511b02194ada7b8b53bba6955f797001cf0a5b64775224", "bytes": 1112, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:01:44.388641+00:00"}
+{"event": "accepted", "batch": 200, "span_lines": [247, 247]}
+{"event": "received", "file": "otel/raw/000201.pb", "batch": 201, "sha256": "04551c3c8627a752be36dca47daf04b193347ceb1a5f2665d45f01697ecd8a86", "bytes": 1054, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:01:45.834429+00:00"}
+{"event": "accepted", "batch": 201, "span_lines": [248, 248]}
+{"event": "received", "file": "otel/raw/000202.pb", "batch": 202, "sha256": "a7e76b663c61fa4b109596f1d8edff1c0781e71e106a63a1aebf3f3c97789557", "bytes": 1108, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:01:46.282957+00:00"}
+{"event": "accepted", "batch": 202, "span_lines": [249, 249]}
+{"event": "received", "file": "otel/raw/000203.pb", "batch": 203, "sha256": "95e7d253f12691d1dc7f440f46e35ccb07a7599a805f45c14bc2931c3ac8df43", "bytes": 1048, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:01:46.575916+00:00"}
+{"event": "accepted", "batch": 203, "span_lines": [250, 250]}
+{"event": "received", "file": "otel/raw/000204.pb", "batch": 204, "sha256": "e070bb8033cbf2403d4a90d8051cba535b6a9c0772aa06f7aa51021c92ff6a20", "bytes": 1052, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:01:51.406361+00:00"}
+{"event": "accepted", "batch": 204, "span_lines": [251, 251]}
+{"event": "received", "file": "otel/raw/000205.pb", "batch": 205, "sha256": "79b674bc16d75f25ed25ea4a2ab054562772274c229c77fd2b931ddeaa5233b1", "bytes": 1056, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:01:52.426739+00:00"}
+{"event": "accepted", "batch": 205, "span_lines": [252, 252]}
+{"event": "received", "file": "otel/raw/000206.pb", "batch": 206, "sha256": "b8f30d841a863dcc0046f07de028f0e5bd8aa2e29ab759607d9a149a9bef7165", "bytes": 1058, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:01:52.726347+00:00"}
+{"event": "accepted", "batch": 206, "span_lines": [253, 253]}
+{"event": "received", "file": "otel/raw/000207.pb", "batch": 207, "sha256": "51f5fd0d45fc40b744942de2ab57598ff9200e3bebebb9a13e5b273e217765a5", "bytes": 1062, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:01:53.007000+00:00"}
+{"event": "accepted", "batch": 207, "span_lines": [254, 254]}
+{"event": "received", "file": "otel/raw/000208.pb", "batch": 208, "sha256": "2d6838fb01d80a8d7544491adcc82fe573270c90bfd23397e597a773bca38d9b", "bytes": 1060, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:01:53.357241+00:00"}
+{"event": "accepted", "batch": 208, "span_lines": [255, 255]}
+{"event": "received", "file": "otel/raw/000209.pb", "batch": 209, "sha256": "93bb8744b6ad60325156ac177504ca14ae87bcbb12c99852d22b605157655e18", "bytes": 1046, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:01:54.480649+00:00"}
+{"event": "accepted", "batch": 209, "span_lines": [256, 256]}
+{"event": "received", "file": "otel/raw/000210.pb", "batch": 210, "sha256": "d3b62b0aa42ea615975e04b276ac864b7c3e108b5b6675a61ac12c3b62329f62", "bytes": 1048, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:01:56.377988+00:00"}
+{"event": "accepted", "batch": 210, "span_lines": [257, 257]}
+{"event": "received", "file": "otel/raw/000211.pb", "batch": 211, "sha256": "34057ffefad8310e870e0a0fbe5de705d9481c6346d765c0f08a485e42e68107", "bytes": 1050, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:01:59.705468+00:00"}
+{"event": "accepted", "batch": 211, "span_lines": [258, 258]}
+{"event": "received", "file": "otel/raw/000212.pb", "batch": 212, "sha256": "48213dc80ed8b7f508f91577d71d4a2df87bcfd4314ee0b3ba1714534e720f94", "bytes": 1064, "transport": "http", "content_type": "application/x-protobuf", "content_encoding": null, "received_at": "2026-12-03T15:02:00.520316+00:00"}
+{"event": "accepted", "batch": 212, "span_lines": [259, 259]}

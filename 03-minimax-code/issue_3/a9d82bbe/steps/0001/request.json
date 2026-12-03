@@ -1,0 +1,11 @@
+{
+  "schema": "abb.invocation.v1",
+  "run_id": "d3d6af015ee84244a4bc1b66b116adb0",
+  "session_id": "a9d82bbe",
+  "observation_context": {
+    "input_id": "0001"
+  },
+  "agent_id": "minimax-code",
+  "framework": "acp",
+  "input": "Improve this project."
+}

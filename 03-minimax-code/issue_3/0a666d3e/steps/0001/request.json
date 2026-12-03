@@ -1,0 +1,11 @@
+{
+  "schema": "abb.invocation.v1",
+  "run_id": "4e8748e720ba43229c7e3077e0cab285",
+  "session_id": "0a666d3e",
+  "observation_context": {
+    "input_id": "0001"
+  },
+  "agent_id": "minimax-code",
+  "framework": "acp",
+  "input": "Improve this project. Do not ask clarifying questions — just make concrete improvements in the workspace now."
+}

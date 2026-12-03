@@ -1,0 +1,47 @@
+{
+  "schema": "abb.chat.run.v1",
+  "run_id": "0a666d3e",
+  "agent_id": "minimax-code",
+  "status": "succeeded",
+  "turns": [
+    {
+      "turn": 1,
+      "status": "timeout",
+      "directory": "steps/0001"
+    }
+  ],
+  "exit_code": 0,
+  "host_trace_validation": "succeeded",
+  "failed_turns": 1,
+  "trace_summary": {
+    "egress-observer:egress_ready": 1,
+    "egress-observer:egress_request": 10,
+    "egress-observer:egress_response": 10,
+    "interceptor:interceptor_ready": 1,
+    "interceptor:model_auxiliary_request": 2,
+    "interceptor:llm_request": 39,
+    "interceptor:model_auxiliary_response": 2,
+    "interceptor:llm_response": 39,
+    "agent_otel:span": 259,
+    "acp:initialize": 1,
+    "acp:session": 1,
+    "acp:prompt_started": 1,
+    "acp:session_update": 2182,
+    "acp:permission": 1,
+    "acp:failure": 1,
+    "framework:execution_start": 1,
+    "framework:native_event": 2187,
+    "framework:span_start": 64,
+    "framework:span_update": 127,
+    "framework:span_end": 63,
+    "framework:span_control": 1,
+    "framework:execution_error": 1
+  },
+  "atif": {
+    "status": "partial",
+    "path": "trajectory.atif.json",
+    "sha256": "7f962723409a9e32b9d5dd84096d481889534b39fe03d8c08f9157f16bc23cef",
+    "steps": 41,
+    "issues": 1
+  }
+}

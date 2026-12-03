@@ -1,0 +1,11 @@
+{
+  "schema": "abb.result.v1",
+  "run_id": "4e8748e720ba43229c7e3077e0cab285",
+  "input_id": "0001",
+  "invocation_id": "4e8748e720ba43229c7e3077e0cab285",
+  "agent_id": "minimax-code",
+  "status": "timeout",
+  "error_type": "TimeoutError",
+  "error": "",
+  "session_usable": false
+}
